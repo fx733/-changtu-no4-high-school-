@@ -369,3 +369,15 @@ ul { list-style: none; }
   .footer-top { grid-template-columns: 1fr; }
   .about-block { padding: 26px; }
 }
+
+/* ===== 站长徽章 ===== */
+.webmaster {
+  font-size: 12px;
+  color: #fff;
+  background: var(--primary-light);
+  padding: 3px 12px;
+  border-radius: 999px;
+  white-space: nowrap;
+  align-self: center;
+  letter-spacing: 1px;
+}
