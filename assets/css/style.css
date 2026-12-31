@@ -1,3 +1,5 @@
+html { scroll-behavior: smooth; }
+#news { scroll-margin-top: 84px; }
 /* 昌图县第四高级中学 - 全站样式 */
 :root {
   --primary: #1a5aa0;
